@@ -1,0 +1,14 @@
+C:\Users\JoãoPedroSilvinoCava\Documents\ResolverDinheiro\bin\Debug\net10.0\ResolverDinheiro.exe
+C:\Users\JoãoPedroSilvinoCava\Documents\ResolverDinheiro\bin\Debug\net10.0\ResolverDinheiro.deps.json
+C:\Users\JoãoPedroSilvinoCava\Documents\ResolverDinheiro\bin\Debug\net10.0\ResolverDinheiro.runtimeconfig.json
+C:\Users\JoãoPedroSilvinoCava\Documents\ResolverDinheiro\bin\Debug\net10.0\ResolverDinheiro.dll
+C:\Users\JoãoPedroSilvinoCava\Documents\ResolverDinheiro\bin\Debug\net10.0\ResolverDinheiro.pdb
+C:\Users\JoãoPedroSilvinoCava\Documents\ResolverDinheiro\obj\Debug\net10.0\ResolverDinheiro.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\JoãoPedroSilvinoCava\Documents\ResolverDinheiro\obj\Debug\net10.0\ResolverDinheiro.AssemblyInfoInputs.cache
+C:\Users\JoãoPedroSilvinoCava\Documents\ResolverDinheiro\obj\Debug\net10.0\ResolverDinheiro.AssemblyInfo.cs
+C:\Users\JoãoPedroSilvinoCava\Documents\ResolverDinheiro\obj\Debug\net10.0\ResolverDinheiro.csproj.CoreCompileInputs.cache
+C:\Users\JoãoPedroSilvinoCava\Documents\ResolverDinheiro\obj\Debug\net10.0\ResolverDinheiro.dll
+C:\Users\JoãoPedroSilvinoCava\Documents\ResolverDinheiro\obj\Debug\net10.0\refint\ResolverDinheiro.dll
+C:\Users\JoãoPedroSilvinoCava\Documents\ResolverDinheiro\obj\Debug\net10.0\ResolverDinheiro.pdb
+C:\Users\JoãoPedroSilvinoCava\Documents\ResolverDinheiro\obj\Debug\net10.0\ResolverDinheiro.genruntimeconfig.cache
+C:\Users\JoãoPedroSilvinoCava\Documents\ResolverDinheiro\obj\Debug\net10.0\ref\ResolverDinheiro.dll
